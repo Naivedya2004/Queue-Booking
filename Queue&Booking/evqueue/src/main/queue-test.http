@@ -1,0 +1,20 @@
+### Join the virtual queue
+POST http://localhost:8080/api/queue/join
+Content-Type: application/json
+
+{
+  "userId": "U123",
+  "vehicleId": "EV99",
+  "stationId": "STAT_1023",
+  "requestedStartTime": "2025-08-05T18:30:00",
+  "etaToStation": "2025-08-05T18:30:00",
+  "batteryPercentage": 12,
+  "desiredChargePercentage": 80,
+  "urgencyLevel":"critical",
+  "reliabilityScore": 45,
+  "membershipLevel":"premium"
+}
+
+###
+
+GET http://localhost:8080/api/queue/STAT_1023
